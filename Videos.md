@@ -6,4 +6,6 @@ A video series is being produced showing how to use DSL3S through its plug-ins f
 
 [2 - Installation](https://www.youtube.com/watch?v=rGLLGkY7KqI)
 
-[3 - First Model](http://youtu.be/fNvLLOEKrl0)
+[3 - First Model](http://youtu.be/s00KmB9Uh1s)
+
+[4 - Movement](http://youtu.be/Jh3HNOgn6aI)
